@@ -1,0 +1,134 @@
+
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.nav-ul{
+  background-color: blue;
+  margin: 0px;
+}
+.nav-ul li{
+display: inline-block;
+padding: 10px;
+} 
+.nav-ul li a{
+  color: aqua;
+  padding: 5px;
+}
+.Footer{
+  position: absolute;
+  bottom: 0;
+  background-color: blue;
+  width: 100%;
+  text-align: center;
+  color: #61dafb;
+}
+.Inputbox{
+  border: 2px solid black;
+  padding: 10px;
+  display: block;
+  margin-left: 30%;
+  width: 200px;
+  height: 50px;
+}
+.addproducts {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.addproducts input {
+  margin: 12px 0;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.addproducts input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.addproducts input::placeholder {
+  color: #999;
+  font-size: 14px;
+}
+
+.addproducts button {
+  margin-top: 15px;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.addproducts button:hover {
+  background: #0056b3;
+}
+.product-list{
+  text-align: center;
+  margin-top: 50px;
+
+}
+.product-list ul li{
+  display: inline-block;
+  border: 1px solid blue;
+  padding: 5px;
+  width: 150px;
+}
+.profilebtn{
+  position: absolute;
+}
+.add-profile{
+  display: flex;
+
+}
+.add-left{
+    max-width: 50%;
+    margin-left: 62px;
+    margin-top: 85px;
+}
+.add-left input{
+    max-width: 50%;
+    margin-left: 62px;
+    margin-top: 85px;
+
+}
